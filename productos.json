@@ -1,0 +1,22 @@
+[
+    {
+        "id_producto": "1",
+        "nombre": "Laptop",
+        "precio": "2500.00"
+    },
+    {
+        "id_producto": "2",
+        "nombre": "Mouse",
+        "precio": "20.50"
+    },
+    {
+        "id_producto": "3",
+        "nombre": "Teclado",
+        "precio": "45.00"
+    },
+    {
+        "id_producto": "4",
+        "nombre": "Monitor",
+        "precio": "150.00"
+    }
+]
